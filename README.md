@@ -9,9 +9,8 @@ https://www.finki.ukim.mk
 
 ## Source Code Repositories
 
-This project consists of two separate implementations of the same testing scope:
-
-### Manual (Classic) Playwright Testing
+### Andrej Arsovski:
+#### Manual (Classic) Playwright Testing
 https://github.com/arsandrej/saucedemo-manual-testing
 
 Contains:
@@ -19,9 +18,7 @@ Contains:
 - Playwright automation using Page Object Model (POM)
 - Human-driven test development and maintenance
 
----
-
-### AI-Augmented Playwright Testing
+#### AI-Augmented Playwright Testing
 https://github.com/arsandrej/saucedemo-ai-augmented
 
 Contains:
@@ -31,7 +28,28 @@ Contains:
 - Human-in-the-loop validation
 
 ---
+### Marko Mijoski
+#### Omni Architect Playwright
+https://github.com/markomijoski/omni-architect-playwright
 
+Contains:
+- AI-assisted test planning (Planner)
+- AI-generated Playwright tests (Generator)
+- AI-assisted fixing and improvements (Healer)
+- AI omni architect master plan
+
+---
+### Marija Cvetanovska
+#### Playwright Testing Project
+https://github.com/marijacvetanovskaa/PlaywrightProject.git
+
+Contains:
+- AI-assisted test planning (Planner)
+- AI-generated Playwright tests (Generator)
+- AI-assisted fixing and improvements (Healer)
+- Human-in-the-loop validation
+
+---
 
 ## Project Overview
 
